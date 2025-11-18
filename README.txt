@@ -1,0 +1,1 @@
+Make sure you create a .env file and put your own data in there and keep it hidden.
